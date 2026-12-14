@@ -1,7 +1,7 @@
 # DeePMD-kit v3 Architecture-Aware Performance Optimization
 
 **Course**: Computer Organization and Architecture (Sichuan University, School of Cyber Science and Engineering)  
-**Upstream Base**: `deepmodeling/deepmd-kit` @ `9ae748f204e05bc5c7336667c441e8724e4c70a7` (`v3.2.2.dev20+g9ae748f20`)  
+**Upstream Base**: `deepmodeling/deepmd-kit` @ `9ae748f200b718681475da38aea924f68ffd03ab` (`v3.2.2.dev20+g9ae748f20`)  
 **Hardware Platform**: AMD Ryzen 9 7945HX (Zen 4, 16c/32t, Dual CCD, 64 MiB L3, AVX-512) + NVIDIA RTX 4060 Laptop GPU (`sm_89`, 24 SM, 32 MiB L2, 8 GiB GDDR6)
 
 ## Three Independent, Upstream-Ready Optimization Branches
